@@ -10,17 +10,23 @@
  */
 class Solution {
     public ListNode swapPairs(ListNode head) {
-        ListNode dummy=new ListNode(0);
-        dummy.next=head;
-        ListNode prev=dummy;
-        while(prev.next!=null&&prev.next.next!=null){
-            ListNode first=prev.next;
-            ListNode second=first.next;
-           first.next=second.next;
-           second.next=first;
-           prev.next=second;
-           prev=first;
+        
+        ListNode dummy = new ListNode(0);
+        dummy.next = head;
+        ListNode prev = dummy;
+
+        while (prev.next != null && prev.next.next != null) {
+            ListNode temp = prev.next.next;
+
+            prev.next.next = temp.next;
+            temp.next = prev.next;
+            prev.next = temp;
+
+            prev = prev.next.next;
         }
+
         return dummy.next;
+    
+        
     }
 }
