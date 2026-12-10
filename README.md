@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Manvi1001/DSA/tree/master/0066-plus-one) |
+| [1929-concatenation-of-array](https://github.com/Manvi1001/DSA/tree/master/1929-concatenation-of-array) |
 ## Math
 |  |
 | ------- |
@@ -32,6 +33,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Manvi1001/DSA/tree/master/0067-add-binary) |
+| [1929-concatenation-of-array](https://github.com/Manvi1001/DSA/tree/master/1929-concatenation-of-array) |
 ## Linked List
 |  |
 | ------- |
