@@ -1,6 +1,6 @@
 class Solution {
     public String addBinary(String a, String b) {
-        StringBuilder result= new StringBuilder();
+        StringBuilder ans=new StringBuilder();
         int i=a.length()-1;
         int j=b.length()-1;
         int carry=0;
@@ -14,10 +14,9 @@ class Solution {
                 sum+=b.charAt(j)-'0';
                 j--;
             }
-            result.append(sum%2);
+            ans.append(sum%2);
             carry=sum/2;
-            
         }
-        return result.reverse().toString();
+        return ans.reverse().toString();
     }
 }
