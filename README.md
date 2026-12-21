@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0066-plus-one](https://github.com/Manvi1001/DSA/tree/master/0066-plus-one) |
 | [0303-range-sum-query-immutable](https://github.com/Manvi1001/DSA/tree/master/0303-range-sum-query-immutable) |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Manvi1001/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/Manvi1001/DSA/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/Manvi1001/DSA/tree/master/0645-set-mismatch) |
 | [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Manvi1001/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0645-set-mismatch](https://github.com/Manvi1001/DSA/tree/master/0645-set-mismatch) |
 ## Sorting
 |  |
