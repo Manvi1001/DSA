@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Manvi1001/DSA/tree/master/0066-plus-one) |
+| [0303-range-sum-query-immutable](https://github.com/Manvi1001/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/Manvi1001/DSA/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/Manvi1001/DSA/tree/master/0645-set-mismatch) |
 | [1470-shuffle-the-array](https://github.com/Manvi1001/DSA/tree/master/1470-shuffle-the-array) |
@@ -68,5 +69,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Design
 |  |
 | ------- |
+| [0303-range-sum-query-immutable](https://github.com/Manvi1001/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0707-design-linked-list](https://github.com/Manvi1001/DSA/tree/master/0707-design-linked-list) |
+## Prefix Sum
+|  |
+| ------- |
+| [0303-range-sum-query-immutable](https://github.com/Manvi1001/DSA/tree/master/0303-range-sum-query-immutable) |
 <!---LeetCode Topics End-->
