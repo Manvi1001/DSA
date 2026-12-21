@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0303-range-sum-query-immutable](https://github.com/Manvi1001/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0485-max-consecutive-ones](https://github.com/Manvi1001/DSA/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/Manvi1001/DSA/tree/master/0645-set-mismatch) |
+| [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
 | [1470-shuffle-the-array](https://github.com/Manvi1001/DSA/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Manvi1001/DSA/tree/master/1929-concatenation-of-array) |
 ## Math
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Manvi1001/DSA/tree/master/0067-add-binary) |
+| [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
 | [1929-concatenation-of-array](https://github.com/Manvi1001/DSA/tree/master/1929-concatenation-of-array) |
 ## Linked List
 |  |
@@ -66,6 +68,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0645-set-mismatch](https://github.com/Manvi1001/DSA/tree/master/0645-set-mismatch) |
+| [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
 ## Design
 |  |
 | ------- |
@@ -75,4 +78,9 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0303-range-sum-query-immutable](https://github.com/Manvi1001/DSA/tree/master/0303-range-sum-query-immutable) |
+| [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
 <!---LeetCode Topics End-->
