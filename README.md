@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/Manvi1001/DSA/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/Manvi1001/DSA/tree/master/0067-add-binary) |
+| [0125-valid-palindrome](https://github.com/Manvi1001/DSA/tree/master/0125-valid-palindrome) |
 ## Stack
 |  |
 | ------- |
@@ -56,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Manvi1001/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0125-valid-palindrome](https://github.com/Manvi1001/DSA/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Manvi1001/DSA/tree/master/0283-move-zeroes) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Manvi1001/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/Manvi1001/DSA/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
