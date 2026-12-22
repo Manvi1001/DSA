@@ -19,6 +19,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0066-plus-one](https://github.com/Manvi1001/DSA/tree/master/0066-plus-one) |
+| [0075-sort-colors](https://github.com/Manvi1001/DSA/tree/master/0075-sort-colors) |
 | [0283-move-zeroes](https://github.com/Manvi1001/DSA/tree/master/0283-move-zeroes) |
 | [0303-range-sum-query-immutable](https://github.com/Manvi1001/DSA/tree/master/0303-range-sum-query-immutable) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/Manvi1001/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -57,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/Manvi1001/DSA/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0075-sort-colors](https://github.com/Manvi1001/DSA/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/Manvi1001/DSA/tree/master/0125-valid-palindrome) |
 | [0283-move-zeroes](https://github.com/Manvi1001/DSA/tree/master/0283-move-zeroes) |
 | [1721-swapping-nodes-in-a-linked-list](https://github.com/Manvi1001/DSA/tree/master/1721-swapping-nodes-in-a-linked-list) |
@@ -73,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/Manvi1001/DSA/tree/master/0075-sort-colors) |
 | [0645-set-mismatch](https://github.com/Manvi1001/DSA/tree/master/0645-set-mismatch) |
 | [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
 ## Design
@@ -89,4 +92,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Manvi1001/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/Manvi1001/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
