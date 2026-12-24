@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0485-max-consecutive-ones](https://github.com/Manvi1001/DSA/tree/master/0485-max-consecutive-ones) |
 | [0643-maximum-average-subarray-i](https://github.com/Manvi1001/DSA/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/Manvi1001/DSA/tree/master/0645-set-mismatch) |
+| [0704-binary-search](https://github.com/Manvi1001/DSA/tree/master/0704-binary-search) |
 | [1094-car-pooling](https://github.com/Manvi1001/DSA/tree/master/1094-car-pooling) |
 | [1470-shuffle-the-array](https://github.com/Manvi1001/DSA/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/Manvi1001/DSA/tree/master/1929-concatenation-of-array) |
@@ -112,4 +113,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/Manvi1001/DSA/tree/master/0209-minimum-size-subarray-sum) |
+| [0704-binary-search](https://github.com/Manvi1001/DSA/tree/master/0704-binary-search) |
 <!---LeetCode Topics End-->
